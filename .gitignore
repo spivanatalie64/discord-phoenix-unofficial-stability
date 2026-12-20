@@ -1,0 +1,8 @@
+# makepkg artifacts: the pinned sources land next to the PKGBUILD and the
+# package is ~400 MB — never commit either.
+/full.distro-*
+/DiscordPhoenixPatcher-*/
+/DiscordPhoenixPatcher-*.tar.gz
+/*.pkg.tar.*
+/src/
+/pkg/
