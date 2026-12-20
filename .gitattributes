@@ -1,0 +1,4 @@
+# Keep POSIX text files LF everywhere: PKGBUILD, the launcher shebang and the
+# .desktop must not pick up CRLF on a clone with autocrlf enabled.
+* text=auto eol=lf
+*.png binary
